@@ -11,7 +11,7 @@ Un programmeur choyer c'est magique, vous verrez. Il vous fera des choses... :o 
 
 
 ### The expert
-Sachez qu'un programmeur pour tout faire !    
+Sachez qu'un programmeur peu tout faire !    
 Mais commencera par faire le minimum sanitaire.    
 
 Du coup pour savoir ce que vous pouvez lui demander ou pas, il vous faudra connaitre son environnement pour savoir travailler avec lui et lui fournir des assets dans un format type.     
