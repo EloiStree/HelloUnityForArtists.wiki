@@ -23,4 +23,4 @@ Connaissez votre métier vous aidera à raisonner un programmeur quand il marche
 Un programmeur non-convaincu est un programmeur qui prendra ses initiatives sur le devant du projet.         
 ![](https://blogimg.ngfiles.com/908000/908904/710032474_ProgrammerArtVsRealArt.jpg)          
 /!\ **Vous ne voulez pas qu'un programmeur prenne des "initiative" sur des choix artistiques !** /!\       
-_**Ils n'ont aucun goût !**_     
+_Se sont des sauvages, ils n'ont aucun goût !_     
