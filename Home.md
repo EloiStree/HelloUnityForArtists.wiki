@@ -20,7 +20,7 @@ Plus vos ressources seront "amicales" et structurées, plus il vous ferra confia
 
 ### De la rigueur !
 Connaissez votre métier vous aidera à raisonner un programmeur quand il marche sur vos plates bandes.
-Un programmeur non-convaincu est un programmeur qui prendra ses initiatives sur le devant du projet.      
-/!\ Vous ne voulez pas qu'un programmeur prenne des "initiative" sur des choix artistiques ! /!\         
-![](https://blogimg.ngfiles.com/908000/908904/710032474_ProgrammerArtVsRealArt.jpg)    
+Un programmeur non-convaincu est un programmeur qui prendra ses initiatives sur le devant du projet.         
+![](https://blogimg.ngfiles.com/908000/908904/710032474_ProgrammerArtVsRealArt.jpg)          
+**/!\ Vous ne voulez pas qu'un programmeur prenne des "initiative" sur des choix artistiques ! /!\**
 _Ils n'ont aucun goût !_
