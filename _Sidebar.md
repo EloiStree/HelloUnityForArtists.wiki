@@ -69,12 +69,6 @@ _Liens temporaires au workshop actuelle_
 - [Elephorm (€)](https://www.elephorm.com/unity-3d.html)
 - [__More here__](https://answers.unity.com/questions/12321/how-can-i-start-learning-unity-fast-list-of-tutori.html)
 
-# Envie d'interagir ?
-- [Question / Issue](https://github.com/JamsCenter/2018_02_12_ArtistHelloToUnity/issues)
-- [Complainte](https://www.youtube.com/watch?v=dQw4w9WgXcQ)
-
-
-![](https://scontent.fbru1-1.fna.fbcdn.net/v/t1.0-9/25552371_10214536096453081_1348439379355190624_n.jpg?oh=0cc00ee47e6fec642aec3603d24e18e1&oe=5ACA412E)
 
 ---------------------
 #### Organisateurs
@@ -83,3 +77,9 @@ _Liens temporaires au workshop actuelle_
 [![](http://www.mobygames.com/images/i/02/44/2207844.png)](http://www.fishingcactus.com/)      
 
 ---------------------
+# Envie d'interagir ?
+- [Question / Issue](https://github.com/JamsCenter/2018_02_12_ArtistHelloToUnity/issues)
+- [Complainte](https://www.youtube.com/watch?v=dQw4w9WgXcQ)
+
+
+![](https://scontent.fbru1-1.fna.fbcdn.net/v/t1.0-9/25552371_10214536096453081_1348439379355190624_n.jpg?oh=0cc00ee47e6fec642aec3603d24e18e1&oe=5ACA412E)
