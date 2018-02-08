@@ -33,13 +33,21 @@ _Liens temporaires au workshop actuelle_
 
 ---------------------
 # Cours Unity
-## Pour artiste seulement
+## Pour artistes seulement
  - Shadow
  - Light
  - Reflexion
  - Gray-box
 
-## Pour développeur et artistes
+### Challenges
+- [Take that Unity !](M%237030)
+- [Programmer are useless](M%237031)
+- [Level Design](M%237032)
+- [Cinematic Entrance](M%237033)
+- [Reign Like](https://github.com/JamsCenter/2017_10_16_UnityStarterPack/wiki/M%237011)
+- [All together](M%237033)
+
+## Pour développeurs et artistes
   A. [Git](https://github.com/JamsCenter/2017_10_16_UnityStarterPack/wiki/TF%23004)       
   C. [Unity3D](https://github.com/JamsCenter/2017_10_16_UnityStarterPack/wiki/TF%23006)       
   G. [Les assets](https://github.com/JamsCenter/2017_10_16_UnityStarterPack/wiki/TF%23009)       
@@ -51,13 +59,6 @@ _Liens temporaires au workshop actuelle_
   Z. [Certification](https://github.com/JamsCenter/2017_10_16_UnityStarterPack/wiki/TF%23024)  
 
 
-## Challenges
-- [Take that Unity !](M%237030)
-- [Programmer are useless](M%237031)
-- [Level Design](M%237032)
-- [Cinematic Entrance](M%237033)
-- [Reign Like](https://github.com/JamsCenter/2017_10_16_UnityStarterPack/wiki/M%237011)
-- [All together](M%237033)
 
 # Formations Unity
 
@@ -75,3 +76,10 @@ _Liens temporaires au workshop actuelle_
 
 ![](https://scontent.fbru1-1.fna.fbcdn.net/v/t1.0-9/25552371_10214536096453081_1348439379355190624_n.jpg?oh=0cc00ee47e6fec642aec3603d24e18e1&oe=5ACA412E)
 
+---------------------
+#### Organisateurs
+[![](http://www.technifutur.be/drafts/2011/formations/MasterCam/images/Logo_Technifutur.png)](http://www.technifutur.be/)       
+-         
+[![](http://www.mobygames.com/images/i/02/44/2207844.png)](http://www.fishingcactus.com/)      
+
+---------------------
