@@ -19,7 +19,7 @@ Du coup pour savoir ce que vous pouvez lui demander ou pas, il vous faudra conna
 Plus vos ressources seront "amicales" et structurées, plus il vous ferra confiance et vous parlera de possibilités et de challenges techniques que vous pourriez entreprendre pour booster votre jeux. 
 
 ### De la rigueur !
-Connaissez votre métier vous aidera à raisonner un programmeur quand il marche sur vos plates bandes.
+Connaissez votre métier pour vous aider à raisonner un programmeur quand il marche sur vos plates bandes.
 Un programmeur non-convaincu est un programmeur qui prendra ses initiatives sur le devant du projet.         
 ![](https://blogimg.ngfiles.com/908000/908904/710032474_ProgrammerArtVsRealArt.jpg)          
 /!\ **Vous ne voulez pas qu'un programmeur prenne des "initiative" sur des choix artistiques !** /!\       
