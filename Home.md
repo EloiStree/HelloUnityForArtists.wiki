@@ -7,7 +7,7 @@ _c'est la porte ouvert à la poésie et la magie de se monde qu'est l'art numér
 ## Le but du cours
 Ce cours à donc pour but d'initier les artistes à Unity3D et à appréhender l'apprivoisement d'un programmeur et ses mœurs.
 Un programmeur choyer c'est magique, vous verrez. Il vous fera des choses... :o Inimaginable.
-[![](http://news.pairade.com/wp-content/uploads/2017/02/244.jpg)](https://youtu.be/MICCMu0ArCw?t=338)     
+[![](http://news.pairade.com/wp-content/uploads/2017/02/244.jpg)](https://www.facebook.com/thekloons/videos/1727451767280378/)     
 
 
 ### The expert
