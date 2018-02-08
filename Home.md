@@ -14,7 +14,7 @@ Un programmeur choyer c'est magique, vous verrez. Il vous fera des choses... :o 
 Sachez qu'un programmeur peu tout faire !    
 Mais commencera par faire le minimum sanitaire.       
 [![](http://img.youtube.com/vi/BKorP55Aqvg/maxresdefault.jpg)](https://youtu.be/BKorP55Aqvg)
-[The expert](https://youtu.be/BKorP55Aqvg)([Solution](https://youtu.be/B7MIJP90biM))
+[The expert](https://youtu.be/BKorP55Aqvg)([Solution](https://youtu.be/B7MIJP90biM))      
 Du coup pour savoir ce que vous pouvez lui demander ou pas, il vous faudra connaitre son environnement pour savoir travailler avec lui et lui fournir des assets dans un format type.     
 Plus vos ressources seront "amicale" et structuré plus ils vous ferra confiance et vous parlera de possibilités et de challenges techniques que vous pourriez entreprendre pour amélioré votre jeux. 
 
