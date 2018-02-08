@@ -7,6 +7,12 @@ _c'est la porte ouvert à la poésie et la magie de se monde qu'est l'art numér
 ## Le but du cours
 Ce cours à donc pour but d'initier les artistes à Unity3D et à appréhender l'apprivoisement d'un programmeur et ses mœurs.
 Un programmeur choyer c'est magique, vous verrez. Il vous fera des choses... :o Inimaginable.
-
-
 ![](https://blogimg.ngfiles.com/908000/908904/710032474_ProgrammerArtVsRealArt.jpg)
+
+
+### The expert
+Sachez qu'un programmeur pour tout faire !    
+Mais commencera par faire le minimum sanitaire.    
+
+Du coup pour savoir ce que vous pouvez lui demander ou pas, il vous faudra connaitre son environnement pour savoir travailler avec lui et lui fournir des assets dans un format type.     
+Plus vos ressources seront "amicale" et structuré plus ils vous ferra confiance et vous parlera de possibilités et de challenges techniques que vous pourriez entreprendre pour amélioré votre jeux. 
