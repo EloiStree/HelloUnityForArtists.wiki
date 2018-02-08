@@ -1,10 +1,12 @@
 # Technifutur
-- [Objectives](Objectives)     
+- [Objectives Developer](Objectives)
+- [Objectives artistes](https://github.com/JamsCenter/2018_02_12_ArtistHelloToUnity/projects/1)     
 - [Attendants Info](Objectives#participants) 
 
 ## Artiste
 _Liens temporaires au workshop actuelle_
 => [**To Do Today**](ToDoToday) <=
+-[12 février](2018_02_12_ToDoToday)
 
 ## Programmeur
   - [6: 22-26 janvier](https://github.com/JamsCenter/2017_10_16_UnityStarterPack/wiki/2018_01_26_ToDoToDay)
@@ -18,6 +20,7 @@ _Liens temporaires au workshop actuelle_
 - [Shared Code](https://codeshare.io/technifutur)  
 - [Discord](https://discord.gg/U4PpdEj)
 - [Slack](https://gamedevliege.slack.com)
+- [Subscribe](https://goo.gl/forms/jokceCGHYPCvnsz42)  
 - [Shared playlist](https://www.youtube.com/playlist?list=PLFAQMlaJo92KJXB9AuwBYipBm22WGeG-M&jct=9kDjGvvFxjjIcLK4KLyUH9LzW0Lo7Q)
 
 
@@ -29,9 +32,14 @@ _Liens temporaires au workshop actuelle_
 [![](http://www.mobygames.com/images/i/02/44/2207844.png)](http://www.fishingcactus.com/)      
 
 ---------------------
-# Cours
-- [Table des matières](https://github.com/JamsCenter/2017_10_16_UnityStarterPack/wiki/home)       
+# Cours Unity
+## Pour artiste seulement
+ - Shadow
+ - Light
+ - Reflexion
+ - Gray-box
 
+## Pour développeur et artistes
   A. [Git](https://github.com/JamsCenter/2017_10_16_UnityStarterPack/wiki/TF%23004)       
   C. [Unity3D](https://github.com/JamsCenter/2017_10_16_UnityStarterPack/wiki/TF%23006)       
   G. [Les assets](https://github.com/JamsCenter/2017_10_16_UnityStarterPack/wiki/TF%23009)       
@@ -41,12 +49,7 @@ _Liens temporaires au workshop actuelle_
   O. [Les techniques d'optimisations](https://github.com/JamsCenter/2017_10_16_UnityStarterPack/wiki/TF%23017)       
   P. [Création en équipe](https://github.com/JamsCenter/2017_10_16_UnityStarterPack/wiki/TF%23018)       
   Z. [Certification](https://github.com/JamsCenter/2017_10_16_UnityStarterPack/wiki/TF%23024)  
-   
-### Autres Matières
-- [Installation & Software](Setup) 
-- [Must know Plug-in](https://github.com/JamsCenter/2017_10_16_UnityStarterPack/wiki/TF%23022) 
-- [Cool Tools](https://github.com/JamsCenter/2017_10_16_UnityStarterPack/wiki/TF%23023)
-- [Intern-ship & Job](https://github.com/JamsCenter/2017_10_16_UnityStarterPack/wiki/M%237015)
+
 
 ## Challenges
 - [Take that Unity !](M%237030)
@@ -55,16 +58,6 @@ _Liens temporaires au workshop actuelle_
 - [Cinematic Entrance](M%237033)
 - [Reign Like](https://github.com/JamsCenter/2017_10_16_UnityStarterPack/wiki/M%237011)
 - [All together](M%237033)
-
-### After work
-- [Augmented Reality Deck](https://github.com/JamsCenter/2017_10_16_UnityStarterPack/wiki/M%237025)
-
-# Community / Be
-- [Slack GameDev Belgium](https://belgiumgamedev.slack.com/)
-- [Brotaru](https://www.facebook.com/bxl.otaru/)
-- [Global Game Jam](https://globalgamejam.org/)
-- [Ludum Dare](http://ldjam.com/)
-- [Jobs in Belgium](Jobs)
 
 # Formations Unity
 
@@ -75,18 +68,10 @@ _Liens temporaires au workshop actuelle_
 - [Elephorm (€)](https://www.elephorm.com/unity-3d.html)
 - [__More here__](https://answers.unity.com/questions/12321/how-can-i-start-learning-unity-fast-list-of-tutori.html)
 
-# Un peu de fun ?
-- [Commit Stip](http://www.commitstrip.com/en/?)
-- [Les joies du code](http://lesjoiesducode.fr/)
-- [CodinGame](https://www.codingame.com/ide/puzzle/platinum-rift-episode-2)
-
 # Envie d'interagir ?
-- [Subscribe](https://goo.gl/forms/jokceCGHYPCvnsz42)  
-- [Question / Issue](https://github.com/JamsCenter/2017_10_16_UnityStarterPack/issues)
+- [Question / Issue](https://github.com/JamsCenter/2018_02_12_ArtistHelloToUnity/issues)
 - [Complainte](https://www.youtube.com/watch?v=dQw4w9WgXcQ)
 
-# Source de ce cours
-[Unity Manual](https://docs.unity3d.com/Manual/index.html), [Google](https://www.google.be/), [My researches](http://www.jams.center/projectsandresearches/) & [Experiences](https://www.linkedin.com/in/jamscenter/), [Unity Course](UdemyUnityCourse), [Ultimate Guide](UdemyUltimateGuide), [Unity Tutorial](UnityTutorials), [Unity Certified Dev](https://github.com/JamsCenter/2017_10_16_UnityStarterPack/wiki/UdemyUnityCertificationCourse), [Anthony Kozak](AnthonyKozak), [Pierre Guerand](PierreGuerand)    
 
 ![](https://scontent.fbru1-1.fna.fbcdn.net/v/t1.0-9/25552371_10214536096453081_1348439379355190624_n.jpg?oh=0cc00ee47e6fec642aec3603d24e18e1&oe=5ACA412E)
 
