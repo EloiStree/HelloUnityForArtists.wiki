@@ -27,19 +27,13 @@ _Liens temporaires au workshop actuelle_
 
 ---------------------
 # Cours Unity
-## Pour artistes seulement
- - Shadow
- - Light
- - Reflexion
- - Gray-box
-
 ### Challenges
 - [Take that Unity !](M%237030)
 - [Programmer are useless](M%237031)
 - [Level Design](M%237032)
 - [Cinematic Entrance](M%237033)
 - [Reign Like](https://github.com/JamsCenter/2017_10_16_UnityStarterPack/wiki/M%237011)
-- [All together](M%237033)
+- [Be part of something](M%237033)
 
 ## Pour développeurs et artistes
   A. [Git](https://github.com/JamsCenter/2017_10_16_UnityStarterPack/wiki/TF%23004)       
