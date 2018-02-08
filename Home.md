@@ -2,12 +2,12 @@
 _La vie entre artistes et programmeurs a toujours été un histoire d'amour._    
 _Mais malgré ses haut et ses bas avec un peu de discipline et de compromis,_    
 _c'est la porte ouvert à la poésie et la magie de se monde qu'est l'art numérique interactif._          
-![](https://i.imgur.com/fztTi.jpg)
+![](https://i.imgur.com/fztTi.jpg)    
 
 ## Le but du cours
 Ce cours à donc pour but d'initier les artistes à Unity3D et à appréhender l'apprivoisement d'un programmeur et ses mœurs.
 Un programmeur choyer c'est magique, vous verrez. Il vous fera des choses... :o Inimaginable.
-![](https://blogimg.ngfiles.com/908000/908904/710032474_ProgrammerArtVsRealArt.jpg)
+![](http://news.pairade.com/wp-content/uploads/2017/02/244.jpg)     
 
 
 ### The expert
@@ -16,3 +16,11 @@ Mais commencera par faire le minimum sanitaire.
 
 Du coup pour savoir ce que vous pouvez lui demander ou pas, il vous faudra connaitre son environnement pour savoir travailler avec lui et lui fournir des assets dans un format type.     
 Plus vos ressources seront "amicale" et structuré plus ils vous ferra confiance et vous parlera de possibilités et de challenges techniques que vous pourriez entreprendre pour amélioré votre jeux. 
+
+### De la rigueur !
+
+Connaissez votre métier vous aidera à raisonner un programmeur quand il marche sur vos plates bandes.    
+Car un programmeur non-convaincu est un programmeur qui prendra ses initiatives sur le devant du projet.      
+/!\ Il est interdit de laisser l'initiative à programmeur de faire des choix artistiques ! /!\         
+![](https://blogimg.ngfiles.com/908000/908904/710032474_ProgrammerArtVsRealArt.jpg)    
+_Ils n'ont aucun goût !_
