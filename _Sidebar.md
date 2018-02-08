@@ -25,12 +25,6 @@ _Liens temporaires au workshop actuelle_
 
 
 
-
-#### Organisateurs
-[![](http://www.technifutur.be/drafts/2011/formations/MasterCam/images/Logo_Technifutur.png)](http://www.technifutur.be/)       
--         
-[![](http://www.mobygames.com/images/i/02/44/2207844.png)](http://www.fishingcactus.com/)      
-
 ---------------------
 # Cours Unity
 ## Pour artistes seulement
