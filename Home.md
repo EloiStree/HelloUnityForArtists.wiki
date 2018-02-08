@@ -5,8 +5,8 @@ _c'est la porte ouvert à la poésie et la magie de se monde qu'est l'art numér
 ![](https://i.imgur.com/fztTi.jpg)
 
 ## Le but du cours
-Ce cours à donc pour but d'initier les artistes à Unity3D et à appréhendée l'apprivoisement d'un programmeur et ses mœurs.
-Un programmeur choyer c'est magique vous verrez. Il vous fera des choses... :o Inimaginable.
+Ce cours à donc pour but d'initier les artistes à Unity3D et à appréhender l'apprivoisement d'un programmeur et ses mœurs.
+Un programmeur choyer c'est magique, vous verrez. Il vous fera des choses... :o Inimaginable.
 
 
 ![](https://blogimg.ngfiles.com/908000/908904/710032474_ProgrammerArtVsRealArt.jpg)
