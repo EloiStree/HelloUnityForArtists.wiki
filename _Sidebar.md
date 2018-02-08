@@ -6,7 +6,7 @@
 ## Artiste
 _Liens temporaires au workshop actuelle_     
 => [**To Do Today**](ToDoToday) <=    
--[12 février](2018_02_12_ToDoToday)    
+-[1: 12 février](2018_02_12_ToDoToday)    
 
 ## Programmeur
   - [6: 22-26 janvier](https://github.com/JamsCenter/2017_10_16_UnityStarterPack/wiki/2018_01_26_ToDoToDay)
