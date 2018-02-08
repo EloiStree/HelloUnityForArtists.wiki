@@ -27,7 +27,8 @@ _Liens temporaires au workshop actuelle_
 
 ---------------------
 # Cours Unity
-_La matière à voir est listée, ici: [Artiste must know](https://github.com/JamsCenter/2018_02_12_ArtistHelloToUnity/projects/1)_      
+_La matière à voir est listée, ici: [Artiste must know]_      
+_(https://github.com/JamsCenter/2018_02_12_ArtistHelloToUnity/projects/1)_      
 _Le cours lui est basé sur la pratique et l'auto-apprentissage par le challenge._      
 
 ### Challenges
