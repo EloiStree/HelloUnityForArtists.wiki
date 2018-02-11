@@ -1,9 +1,9 @@
 # Unity 3D, no limit !
 [![](http://img.youtube.com/vi/8lWpnvNxs8k/maxresdefault.jpg)](https://www.youtube.com/watch?v=8lWpnvNxs8k)
 - [Démo Technique](https://www.youtube.com/watch?v=8lWpnvNxs8k)
-- [Adam Playlist](https://www.youtube.com/watch?v=GXI0l3yqBrA&list=PLX2vGYjWbI0Relv3zkQu-zbqYwdTxqZpS) ( 1, 2, 3)
+- [Adam Playlist](https://www.youtube.com/watch?v=GXI0l3yqBrA&list=PLX2vGYjWbI0Relv3zkQu-zbqYwdTxqZpS) ([1](#), [2](#), [3](#))        
 Unity est un outil de création de jeux vidéo agé de 3-5 ans.      
-Il est composé d'un énorme communauté de développeurs travaillant à son amélioration quotidienment.    
+Il est composé d'une énorme communauté de développeurs travaillant à son amélioration quotidienment.    
 Mais que peut on faire avec cette outil ?       
 
 ## Pourquoi Unity et pas: Unreal Engine, Cry Engine... ?
