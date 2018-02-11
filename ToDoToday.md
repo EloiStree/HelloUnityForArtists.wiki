@@ -6,7 +6,7 @@
   - Interface
   - [Unity Standard](https://unity3d.com/fr/learn/tutorials/modules/intermediate/live-training-archive/prototyping-standard-assets)
   - Importation de son 
-  - Importation d'assets 3D
+  - Importation d'assets 2D
   - Importation d'un modèle 3D
 - Démo d'un script de rotation
 - Introduction aux tutoriaux Unity3D
