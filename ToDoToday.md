@@ -8,6 +8,7 @@
   - Importation de son 
   - Importation d'assets 2D
   - Importation d'un modèle 3D
+- Utilisation des animations
 - Démo d'un script de rotation
 - Introduction aux tutoriaux Unity3D
 - Challenge: ["Unity is so easy !"](https://github.com/JamsCenter/2018_02_12_ArtistHelloToUnity/wiki/M%237035)
