@@ -3,7 +3,7 @@
 __Unity est un outil de création de jeux vidéo agé de 3-5 ans.__      
 __Il est composé d'une énorme communauté de développeurs travaillant à son amélioration quotidienment.__ 
        
-__Mais que peut on faire avec cette outil ?__  
+__Mais que peut on faire avec cet outil ?__  
 
 - [Démo Technique](https://www.youtube.com/watch?v=8lWpnvNxs8k)
 - [Adam Playlist](https://www.youtube.com/watch?v=GXI0l3yqBrA&list=PLX2vGYjWbI0Relv3zkQu-zbqYwdTxqZpS) ([1](https://youtu.be/GXI0l3yqBrA?list=PLX2vGYjWbI0Relv3zkQu-zbqYwdTxqZpS), [2](https://youtu.be/R8NeB10INDo?list=PLX2vGYjWbI0Relv3zkQu-zbqYwdTxqZpS), [3](https://youtu.be/tSDsi2ItktY?list=PLX2vGYjWbI0Relv3zkQu-zbqYwdTxqZpS))        
