@@ -1,5 +1,5 @@
 # Technifutur 
-- [Participant Info](Objectives#participants) 
+- [Participant Info](https://github.com/JamsCenter/2017_10_16_UnityStarterPack/wikiObjectives#participants) 
 
 ## Artiste
 _Liens temporaires au workshop actuelle_     
@@ -12,7 +12,7 @@ _Liens temporaires au workshop actuelle_
 - [5: ~~16 février~~](https://github.com/JamsCenter/2018_02_12_ArtistHelloToUnity/wiki/2018_02_16_ToDoToday)   
 
 ## Programmeur
-- [Objectifs Développer](Objectives)
+- [Objectifs Développer](https://github.com/JamsCenter/2017_10_16_UnityStarterPack/wiki/Objectives)
 
 
 #### Communication 
