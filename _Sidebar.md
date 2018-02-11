@@ -1,5 +1,5 @@
 # Technifutur 
-- [Participant Info](https://github.com/JamsCenter/2017_10_16_UnityStarterPack/wiki/Objectives#participants) 
+- [Participants Info](https://github.com/JamsCenter/2017_10_16_UnityStarterPack/wiki/Objectives#participants) 
 
 ## Artiste
 _Liens temporaires au workshop actuelle_     
