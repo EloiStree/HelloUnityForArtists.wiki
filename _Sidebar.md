@@ -1,20 +1,19 @@
-# Technifutur
-- [Objectifs Développer](Objectives)
-- [Objectifs artistes](https://github.com/JamsCenter/2018_02_12_ArtistHelloToUnity/projects/1)     
+# Technifutur 
 - [Participant Info](Objectives#participants) 
 
 ## Artiste
 _Liens temporaires au workshop actuelle_     
-=> [**To Do Today**](ToDoToday) <=    
-- [1: 12 février](2018_02_12_ToDoToday)    
+=> [**To Do Today**](ToDoToday) <=   
+- [Objectifs artistes](https://github.com/JamsCenter/2018_02_12_ArtistHelloToUnity/projects/1)    
+- [1: ~~12 février~~](https://github.com/JamsCenter/2018_02_12_ArtistHelloToUnity/wiki/2018_02_12_ToDoToday)    
+- [2: ~~13 février~~](https://github.com/JamsCenter/2018_02_12_ArtistHelloToUnity/wiki/2018_02_13_ToDoToday)    
+- [3: ~~14 février~~](https://github.com/JamsCenter/2018_02_12_ArtistHelloToUnity/wiki/2018_02_14_ToDoToday)    
+- [4: ~~15 février~~](https://github.com/JamsCenter/2018_02_12_ArtistHelloToUnity/wiki/2018_02_15_ToDoToday)    
+- [5: ~~16 février~~](https://github.com/JamsCenter/2018_02_12_ArtistHelloToUnity/wiki/2018_02_16_ToDoToday)   
 
 ## Programmeur
-  - [6: 22-26 janvier](https://github.com/JamsCenter/2017_10_16_UnityStarterPack/wiki/2018_01_26_ToDoToDay)
-  - [5: 14-19 janvier](https://github.com/JamsCenter/2017_10_16_UnityStarterPack/wiki/2018_01_19_ToDoToDay)
-  - [4: 8-12 janvier](https://github.com/JamsCenter/2017_10_16_UnityStarterPack/wiki/2018_01_12_ToDoToday)
-  - [3: 3-5 janvier](https://github.com/JamsCenter/2017_10_16_UnityStarterPack/wiki/2018_01_05_ToDoToday)
-  - [2: 18-21 décembre](https://github.com/JamsCenter/2017_10_16_UnityStarterPack/wiki/2017_12_21_ToDoToday)
-  - [1: 11-15 décembre](https://github.com/JamsCenter/2017_10_16_UnityStarterPack/wiki/2017_12_15_ToDoToday)
+- [Objectifs Développer](Objectives)
+
 
 #### Communication 
 - [Shared Code](https://codeshare.io/technifutur)  
