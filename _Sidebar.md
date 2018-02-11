@@ -1,7 +1,7 @@
 # Technifutur
-- [Objectives Developer](Objectives)
-- [Objectives artistes](https://github.com/JamsCenter/2018_02_12_ArtistHelloToUnity/projects/1)     
-- [Attendants Info](Objectives#participants) 
+- [Objectifs Développer](Objectives)
+- [Objectifs artistes](https://github.com/JamsCenter/2018_02_12_ArtistHelloToUnity/projects/1)     
+- [Participant Info](Objectives#participants) 
 
 ## Artiste
 _Liens temporaires au workshop actuelle_     
