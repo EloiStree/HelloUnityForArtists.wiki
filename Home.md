@@ -51,3 +51,14 @@ Un programmeur non-convaincu est un programmeur qui prendra ses initiatives sur 
 ![](https://blogimg.ngfiles.com/908000/908904/710032474_ProgrammerArtVsRealArt.jpg)          
 /!\ **Vous ne voulez pas qu'un programmeur prenne des "initiative" sur des choix artistiques !** /!\       
 _Se sont des sauvages, ils n'ont aucun goût !_     
+
+
+## #RTFM & #LMGTFY
+Bien que je suis votre humble guide durant ce cours.     
+N'oubliez pas que je ne suis pas le savoir ultime. Loin de là.   
+Deux notions sont donc très importantes #RTFM & #LMGTFY   
+
+![](http://i2.kym-cdn.com/photos/images/facebook/000/017/668/Mao_RTFM_vectorize_by_cmenghi.png)
+
+Je vous invite à visiter le lien suivant pour comprendre 👍:   
+http://lmgtfy.com/?q=RTFM    
