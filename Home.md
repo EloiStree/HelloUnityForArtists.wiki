@@ -25,7 +25,7 @@ __Mais que peut on faire avec cet outil ?__
 
 
 
-# Work with programmer under Unity3D 
+# Travailler avec des programmeurs Unity3D 
 _La vie entre artistes et programmeurs a toujours été un histoire d'amour._    
 _Mais malgré ses haut et ses bas avec un peu de discipline et de compromis,_    
 _c'est la porte ouvert à la poésie et la magie de se monde qu'est l'art numérique interactif._          
