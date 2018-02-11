@@ -32,11 +32,11 @@ _[Artiste must know](https://github.com/JamsCenter/2018_02_12_ArtistHelloToUnity
 _Le cours lui est basé sur la pratique et l'auto-apprentissage par le challenge._      
 
 ### Challenges
-- [Take that Unity !](M%237030)
-- [Programmer are useless](M%237031)
+- [Unity is so easy!](M%237030)
 - [Level Design](M%237032)
-- [Cinematic Entrance](M%237033)
 - [Reign Like](https://github.com/JamsCenter/2017_10_16_UnityStarterPack/wiki/M%237011)
+- [Programmer are useless](M%237031)
+- [Cinematic Entrance](M%237033)
 - [Be part of something](M%237033)
 
 ## Pour développeurs et artistes
