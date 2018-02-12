@@ -1,11 +1,16 @@
 # Objectif
 - ~~Définir le cadre et les objectifs de la formation~~
-- Mise en place des postes et du matériel
+- ~~Mise en place des postes et du matériel~~
 - Enregistrement sur Google Form, Slack
 - Introduction à l'interface de Unity3D
-  - Interface
+  - ~~Interface~~ ([Card](https://github.com/JamsCenter/2018_02_12_ArtistHelloToUnity/projects/1#card-7280659))
   - [Unity Standard](https://unity3d.com/fr/learn/tutorials/modules/intermediate/live-training-archive/prototyping-standard-assets)
-  - Importation de son 
+     - ~~Character controller~~
+     - Post effect
+     - Terrain
+     - 
+  - ~~Particule~~
+  - Importation de son (Music, Sound)
   - Importation d'assets 2D: Texture, Sprite
   - Importation d'un modèle 3D
 - Utilisation des animations
