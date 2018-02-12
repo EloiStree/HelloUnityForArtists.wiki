@@ -4,6 +4,7 @@
 - Découvrir [PlayMaker](https://assetstore.unity.com/packages/tools/visual-scripting/playmaker-368)
 - Découvrir [Amplify Shader](https://assetstore.unity.com/packages/tools/visual-scripting/amplify-shader-editor-68570) | [Shader Toy](https://www.shadertoy.com/)
   - Exemple:  [Hexago](https://www.shadertoy.com/view/MdcXzn) | [Balls](https://www.shadertoy.com/view/4dKGRt) | [Psychédélique](https://www.shadertoy.com/view/MdccWr)
+- Create Level from a [Modular Pack](https://assetstore.unity.com/packages/3d/environments/sci-fi/sci-fi-styled-modular-pack-82913) 
 ------------------------------------------------------
 
 # Day 1: Objectif
