@@ -1,6 +1,8 @@
 # Objectif
 ![](https://camo.githubusercontent.com/fb30ddec6c3d524133d8a7207b3c6ce9cec8b982/68747470733a2f2f626c6f67732e756e69747933642e636f6d2f77702d636f6e74656e742f75706c6f6164732f323031352f31322f43696e656d61746963496d616765456666656374735f426c6f67706f73745f53637265656e73686f745f30322e6a7067)
 - Découvrir Pro-Builder ([Basic](https://assetstore.unity.com/packages/tools/modeling/probuilder-basic-11919) | [Advanced](https://assetstore.unity.com/packages/tools/modeling/probuilder-advanced-3558))
+  - [Hello ProBuilder](https://www.youtube.com/playlist?list=PLFAQMlaJo92IR-Ys8wboRO1B378TtIyYA)
+  - [Tutorials Playlist](https://www.youtube.com/watch?v=Xn8YPCnnoDc&list=PLrJfHfcFkLM-b6_N-musBp4MFaEnxpF6y)
 - Découvrir [PlayMaker](https://assetstore.unity.com/packages/tools/visual-scripting/playmaker-368)
 - Découvrir [Amplify Shader](https://assetstore.unity.com/packages/tools/visual-scripting/amplify-shader-editor-68570) | [Shader Toy](https://www.shadertoy.com/)
   - Exemple:  [Hexago](https://www.shadertoy.com/view/MdcXzn) | [Balls](https://www.shadertoy.com/view/4dKGRt) | [Psychédélique](https://www.shadertoy.com/view/MdccWr)
