@@ -1,5 +1,5 @@
 # Objectif
-- Définir le cadre et les objectifs de la formation
+- ~~Définir le cadre et les objectifs de la formation~~
 - Mise en place des postes et du matériel
 - Enregistrement sur Google Form, Slack
 - Introduction à l'interface de Unity3D
