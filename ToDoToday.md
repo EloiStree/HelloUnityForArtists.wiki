@@ -3,6 +3,7 @@
 - Découvrir Pro-Builder ([Basic](https://assetstore.unity.com/packages/tools/modeling/probuilder-basic-11919) | [Advanced](https://assetstore.unity.com/packages/tools/modeling/probuilder-advanced-3558))
 - Découvrir [PlayMaker](https://assetstore.unity.com/packages/tools/visual-scripting/playmaker-368)
 - Découvrir [Amplify Shader](https://assetstore.unity.com/packages/tools/visual-scripting/amplify-shader-editor-68570) | [Shader Toy](https://www.shadertoy.com/)
+- Exemple:  [Hexago](https://www.shadertoy.com/view/MdcXzn) | [Balls][https://www.shadertoy.com/view/4dKGRt) | [Psychédélique](https://www.shadertoy.com/view/MdccWr)
 
 # Objectif
 - ~~Définir le cadre et les objectifs de la formation~~
