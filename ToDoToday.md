@@ -25,7 +25,7 @@
 - Découvrir Pro-Builder ([Basic](https://assetstore.unity.com/packages/tools/modeling/probuilder-basic-11919) | [Advanced](https://assetstore.unity.com/packages/tools/modeling/probuilder-advanced-3558))
   - [Hello ProBuilder](https://www.youtube.com/playlist?list=PLFAQMlaJo92IR-Ys8wboRO1B378TtIyYA)
   - [Tutorials Playlist](https://www.youtube.com/watch?v=Xn8YPCnnoDc&list=PLrJfHfcFkLM-b6_N-musBp4MFaEnxpF6y)
-- Découvrir [PlayMaker](https://assetstore.unity.com/packages/tools/visual-scripting/playmaker-368)
+- ~~Découvrir [PlayMaker](https://assetstore.unity.com/packages/tools/visual-scripting/playmaker-368)~~
 - Create Level from a [Modular Pack](https://assetstore.unity.com/packages/3d/environments/sci-fi/sci-fi-styled-modular-pack-82913) 
 - ~~[Blender exploration](https://www.blender.org/)~~
 - [Vertex Color](https://forum.unity.com/threads/standard-shader-with-vertex-colors.316529/)
