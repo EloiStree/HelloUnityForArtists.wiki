@@ -17,6 +17,7 @@
 
 ## Supp
 - ~~[CPU vs GPU](https://www.youtube.com/watch?v=-P28LKWTzrI)~~
+- ~~Introduction à la création d'assets par la VR~~
 ------------------------------------------------------
 
 # Day 1: Objectif
