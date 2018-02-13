@@ -7,7 +7,10 @@
     - [Quick Tuto](https://www.youtube.com/watch?v=f2ia28kSiLs)
     - [Doom !](https://www.youtube.com/watch?v=f2ia28kSiLs)
 - [Vous avez 1 heure ;)](https://youtu.be/j0UfK2evqiU)
-- [TextMesh Pro](https://assetstore.unity.com/packages/essentials/beta-projects/textmesh-pro-84126)
+- Light & Shadow
+- Skybox
+- Fog 
+- [StarGate Challenge](https://youtu.be/L6ZDC56R6sQ)
 ----------------------
 
 # Objectif
