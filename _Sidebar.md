@@ -6,7 +6,7 @@
 _Liens temporaires au workshop actuelle_     
 => [**To Do Today**](ToDoToday) <=   
 - [Objectifs artistes](https://github.com/JamsCenter/2018_02_12_ArtistHelloToUnity/projects/1)    
-- [1: ~~12 février~~](https://github.com/JamsCenter/2018_02_12_ArtistHelloToUnity/wiki/2018_02_12_ToDoToday)    
+- [1: 12 février](https://github.com/JamsCenter/2018_02_12_ArtistHelloToUnity/wiki/2018_02_12_ToDoToday)    
 - [2: ~~13 février~~](https://github.com/JamsCenter/2018_02_12_ArtistHelloToUnity/wiki/2018_02_13_ToDoToday)    
 - [3: ~~14 février~~](https://github.com/JamsCenter/2018_02_12_ArtistHelloToUnity/wiki/2018_02_14_ToDoToday)    
 - [4: ~~15 février~~](https://github.com/JamsCenter/2018_02_12_ArtistHelloToUnity/wiki/2018_02_15_ToDoToday)    
