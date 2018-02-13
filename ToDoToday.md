@@ -14,6 +14,9 @@
 - Material: Albedo, Normal , Emission, Mask
 - Matériel: Tiling, Offset
 - Light and shadow
+
+## Supp
+- [CPU vs GPU](https://www.youtube.com/watch?v=-P28LKWTzrI)
 ------------------------------------------------------
 
 # Day 1: Objectif
