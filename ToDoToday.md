@@ -1,5 +1,5 @@
 [![](https://camo.githubusercontent.com/9092c4da96d9e00f6b2ad51cc5b5b1b0f5865132/687474703a2f2f696d6167652e6a657578766964656f2e636f6d2f6d65646961732d6d642f3134383030302f313438303030303536302d383937382d636172642e6a7067)](https://github.com/JamsCenter/2017_10_16_UnityStarterPack/wiki/M%237011)
-- Challenge: [Reign Like](https://github.com/JamsCenter/2017_10_16_UnityStarterPack/wiki/M%237011)
+- ~~Challenge: [Reign Like](https://github.com/JamsCenter/2017_10_16_UnityStarterPack/wiki/M%237011)~~
 - ~~[Unity Canvas](https://docs.unity3d.com/Manual/UICanvas.html)~~
   - ~~[Canvas](https://unity3d.com/fr/learn/tutorials/s/user-interface-ui)~~
   - ~~[RectTransform](https://unity3d.com/fr/learn/tutorials/modules/beginner/ui/rect-transform?playlist=17111)~~
