@@ -1,8 +1,5 @@
 
 # Day 4-5: Objectif
-## Record
-- [Chrono Lapse](https://code.google.com/archive/p/chronolapse/downloads)
-- [Open Broadcaster Software](https://obsproject.com/)
 
 ## Group
 [![](https://steemitimages.com/0x0/http://www.microej.com/wp-content/uploads/2015/05/github.png)](https://desktop.github.com/)
@@ -10,6 +7,11 @@
 - [GitHub Desktop](https://desktop.github.com/)
 - [Source Tree](https://www.sourcetreeapp.com/)
 - [Git Guide](http://rogerdudler.github.io/git-guide/)
+
+## Record
+- [Chrono Lapse](https://code.google.com/archive/p/chronolapse/downloads)
+- [Open Broadcaster Software](https://obsproject.com/)
+
 ## To learn
 - Pro-Builder ([Basic](https://assetstore.unity.com/packages/tools/modeling/probuilder-basic-11919) | [Advanced](https://assetstore.unity.com/packages/tools/modeling/probuilder-advanced-3558))
   - [Manual](http://procore3d.github.io/probuilder2/)
