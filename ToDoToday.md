@@ -8,6 +8,11 @@
 - [Source Tree](https://www.sourcetreeapp.com/)
 - [Git Guide](http://rogerdudler.github.io/git-guide/)
 
+
+### Challenge
+[![](http://img.youtube.com/vi/L6ZDC56R6sQ/maxresdefault.jpg)](https://www.youtube.com/watch?v=L6ZDC56R6sQ)
+ - [Project Stargate](https://github.com/JamsCenter/2018_02_13_StargateChallenge)
+
 ## Record
 - [Chrono Lapse](https://code.google.com/archive/p/chronolapse/downloads)
 - [Open Broadcaster Software](https://obsproject.com/)
@@ -24,10 +29,6 @@
 - Skybox
 - Fog 
 
-
-
-## Challenge
- - [Project Stargate](https://github.com/JamsCenter/2018_02_13_StargateChallenge)
 
 # Day 3: Objectif
 
