@@ -14,6 +14,14 @@
 - [Créer un menu simple](https://youtu.be/8Z1rWm4B9eY)
 - [Créer un menu complexe](https://www.youtube.com/watch?v=54of3yxrEGI)
 
+## Supp
+- Utiliser PlayMaker
+  - ~~Call Method~~
+  - ~~Play Animation~~
+  - ~~Activate Game Object~~
+  - ~~SendEvent(String)~~
+  - ~~Play Sound~~
+  - Set Animator Trigger
 
 ----------------------
 
