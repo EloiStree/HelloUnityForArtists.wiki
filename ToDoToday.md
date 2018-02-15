@@ -14,8 +14,8 @@
  - [Project Stargate](https://github.com/JamsCenter/2018_02_13_StargateChallenge)
 
 ## Record
-- [Chrono Lapse](https://code.google.com/archive/p/chronolapse/downloads)
-- [Open Broadcaster Software](https://obsproject.com/)
+- ~~[Chrono Lapse](https://code.google.com/archive/p/chronolapse/downloads)~~
+- ~~[Open Broadcaster Software](https://obsproject.com/)~~
 
 ## To learn
 - Pro-Builder ([Basic](https://assetstore.unity.com/packages/tools/modeling/probuilder-basic-11919) | [Advanced](https://assetstore.unity.com/packages/tools/modeling/probuilder-advanced-3558))
@@ -24,11 +24,13 @@
     - [In 2 minutes](https://youtu.be/a8JOk8nuK0k)
     - [Quick Tuto](https://www.youtube.com/watch?v=f2ia28kSiLs)
     - [Doom !](https://www.youtube.com/watch?v=f2ia28kSiLs)
-- [Vous avez 1 heure ;)](https://youtu.be/j0UfK2evqiU)
+- ~~[Vous avez 1 heure ;)](https://youtu.be/j0UfK2evqiU)~~
 - Light & Shadow
 - [Skybox](https://assetstore.unity.com/search?q=skybox)
 - Fog 
 
+## Supp
+- ~~Time to record for portfolio~~
 
 # Day 3: Objectif
 
